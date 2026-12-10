@@ -259,7 +259,7 @@ export const BannerControls: React.FC<Props> = ({
               <input
                 type="range"
                 min={25}
-                max={95}
+                max={100}
                 value={bannerScale}
                 onChange={(e) => onChange({ banner_scale: Number(e.target.value) })}
                 className="w-full"
